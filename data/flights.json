@@ -1,0 +1,38 @@
+[
+    {
+        "id": "FL101",
+        "airline": "Emirates",
+        "destination": "London",
+        "time": "14:30",
+        "type": "Departure",
+        "passengers": 180,
+        "status": "Completed",
+        "gate": "A1",
+        "runway": "Runway 2",
+        "delay": 2
+    },
+    {
+        "id": "FL102",
+        "airline": "Qatar Airways",
+        "destination": "Doha",
+        "time": "15:45",
+        "type": "Departure",
+        "passengers": 150,
+        "status": "Completed",
+        "gate": "A2",
+        "runway": "Runway 2",
+        "delay": 1
+    },
+    {
+        "id": "FL103",
+        "airline": "Etihad",
+        "destination": "Abu Dhabi",
+        "time": "16:20",
+        "type": "Arrival",
+        "passengers": 120,
+        "status": "Completed",
+        "gate": "A3",
+        "runway": "Runway 1",
+        "delay": 0
+    }
+]
