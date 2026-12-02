@@ -25,8 +25,8 @@ A simple python airport operations simulator built with tkinter.
 
 # How to Run
 
-Install Python.
-Open the project folder in VS Code.
+install python.
+Open the project folder in vs code.
 Open the terminal.
-Run:
+run:
 py main.py
