@@ -34,5 +34,17 @@
         "gate": "A3",
         "runway": "Runway 1",
         "delay": 0
+    },
+    {
+        "id": "FL104",
+        "airline": "Air India",
+        "destination": "Dubai",
+        "time": "18:50",
+        "type": "Departure",
+        "passengers": 300,
+        "status": "Completed",
+        "gate": "A1",
+        "runway": "Runway 2",
+        "delay": 0
     }
 ]
